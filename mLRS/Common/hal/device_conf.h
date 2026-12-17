@@ -219,6 +219,23 @@ The default selection of frequency bands can be overruled by feature defines.
 #endif
 
 
+//-- TDRONE
+
+#ifdef RX_DRONE_TAIL_WLE5CC
+  #define DEVICE_NAME "Drone Tail"
+  #define DEVICE_IS_RECEIVER
+  #define DEVICE_HAS_SX126x
+  #define FREQUENCY_BAND_866_MHZ_IN
+#endif
+
+#ifdef TX_GCS_TAIL_WLE5JC
+  #define DEVICE_NAME "GCS Tail"
+  #define DEVICE_IS_TRANSMITTER
+  #define DEVICE_HAS_SX126x
+  #define FREQUENCY_BAND_866_MHZ_IN
+#endif
+
+
 //-- DIY Boards, 2.4 GHz Devices
 
 #ifdef RX_DIY_E28DUAL_BOARD02_F103CB

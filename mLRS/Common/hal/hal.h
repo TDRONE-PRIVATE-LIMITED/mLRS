@@ -196,6 +196,17 @@ extern "C" { void delay_ms(uint16_t ms); }
 #endif
 
 
+//-- TDRONE
+
+#ifdef RX_DRONE_TAIL_WLE5CC
+#include "stm32/rx-hal-drone-tail-wle5cc.h"
+#endif
+
+#ifdef TX_GCS_TAIL_WLE5JC
+#include "stm32/tx-hal-gcs-tail-wle5jc.h"
+#endif
+
+
 //-- DIY Boards, 2.4 GHz Devices
 
 #ifdef RX_DIY_E28DUAL_BOARD02_F103CB

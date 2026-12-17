@@ -1110,6 +1110,13 @@ TLIST = [
         'extra_D_list' : ['MLRS_FEATURE_433_MHZ','MLRS_FEATURE_E77_XTAL'],
         'appendix' : '-400-xtal',
     },{
+#-- TDRONE
+        'target' : 'rx-drone-tail-wle5cc',              'target_D' : 'RX_DRONE_TAIL_WLE5CC',
+        'extra_D_list' : [], 'appendix' : '',
+    },{
+        'target' : 'tx-gcs-tail-wle5jc',                'target_D' : 'TX_GCS_TAIL_WLE5JC',
+        'extra_D_list' : [], 'appendix' : '',
+    },{
 
 #-- rx easytosolder E77 E22
         'target' : 'rx-easysolder-E77-E22-wle5cc',      'target_D' : 'RX_DIY_E77_E22_WLE5CC',
